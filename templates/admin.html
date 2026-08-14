@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Admin Dashboard</title>
+</head>
+<body>
+
+<h1>All Orders</h1>
+
+<table border="1">
+
+<tr>
+    <th>Product</th>
+    <th>Quantity</th>
+    <th>Name</th>
+    <th>Address</th>
+</tr>
+
+{% for order in orders %}
+
+<tr>
+    <td>{{ order.product_name }}</td>
+    <td>{{ order.quantity }}</td>
+    <td>{{ order.customer_name }}</td>
+    <td>{{ order.address }}</td>
+</tr>
+
+{% endfor %}
+
+</table>
+
+</body>
+</html>

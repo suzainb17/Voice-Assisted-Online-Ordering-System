@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Voice Assisted Online Ordering</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+    <header>
+        <h1>Voice Assisted Online Ordering System</h1>
+        <button onclick="startVoiceAssistant()">
+            🎤 Voice Assistant
+        </button>
+        <p>Order products using voice commands</p>     
+    </header>
+
+    <div class="slider">
+
+    <img
+        id="slide"
+        src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?q=80&w=1200&auto=format&fit=crop"
+        alt="Food Slider">
+    </div>
+
+    <div class="container">
+
+        <div class="product-card">
+            <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?q=80&w=1000&auto=format&fit=crop" alt="Burger">
+            <h2>Burger</h2>
+            <p>Price: ₹120</p>
+            <button onclick="selectProduct('Burger')">Select</button>
+        </div>
+
+        <div class="product-card">
+            <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591" alt="Pizza">
+            <h2>Pizza</h2>
+            <p>Price: ₹250</p>
+            <button onclick="selectProduct('Pizza')">Select</button>
+        </div>
+
+        <div class="product-card">
+            <img src="https://images.unsplash.com/photo-1528735602780-2552fd46c7af?q=80&w=1000&auto=format&fit=crop" alt="Sandwich">
+            <h2>Sandwich</h2>
+            <p>Price: ₹90</p>
+            <button onclick="selectProduct('Sandwich')">Select</button>
+        </div>
+
+        <div class="product-card">
+             <img src="https://images.unsplash.com/photo-1621996346565-e3dbc646d9a9?q=80&w=1000&auto=format&fit=crop" alt="Pasta">
+            <h2>Pasta</h2>
+            <p>Price: ₹180</p>
+            <button onclick="selectProduct('Pasta')">Select</button>
+        </div>
+
+        <div class="product-card">
+            <img src="https://images.unsplash.com/photo-1573080496219-bb080dd4f877?q=80&w=1000&auto=format&fit=crop"alt="French Fries">
+             <h2>French Fries</h2> 
+             <p>Price: ₹100</p>
+             <button onclick="selectProduct('French Fries')">
+                Select
+            </button>
+        </div>
+
+        <div class="product-card">
+            <img src="https://images.unsplash.com/photo-1551504734-5ee1c4a1479b?q=80&w=1000&auto=format&fit=crop"alt="Tacos">
+            <h2>Tacos</h2>
+            <p>Price: ₹150</p>
+            <button onclick="selectProduct('Tacos')">
+                Select
+            </button>
+        </div>
+
+        <div class="product-card">
+            <img src="https://images.unsplash.com/photo-1551892374-ecf8754cf8b0?q=80&w=1000&auto=format&fit=crop"alt="Spaghetti">
+            <h2>Spaghetti</h2>
+            <p>Price: ₹200</p>
+            <button onclick="selectProduct('Spaghetti')">
+                Select
+            </button>
+        </div>
+
+        <div class="product-card">
+            <img src="https://images.unsplash.com/photo-1544145945-f90425340c7e?q=80&w=1000&auto=format&fit=crop"alt="Cold Drink">
+            <h2>Cold Drink</h2>
+            <p>Price: ₹60</p>
+            <button onclick="selectProduct('Cold Drink')">
+                Select
+            </button>
+        </div>
+
+        <div class="product-card">
+            <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?q=80&w=1000&auto=format&fit=crop" alt="Chocolate Cake">
+            <h2>Chocolate Cake</h2>
+            <p>Price: ₹220</p>
+            <button onclick="selectProduct('Chocolate Cake')">
+                Select
+            </button>
+        </div>
+            <!-- Paneer Tikka -->
+        <div class="product-card">
+            <img src="https://images.unsplash.com/photo-1567188040759-fb8a883dc6d8?q=80&w=1000&auto=format&fit=crop"
+                alt="Paneer Tikka">
+            <h2>Paneer Tikka</h2>
+            <p>Price: ₹220</p>
+            <button onclick="selectProduct('Paneer Tikka')">Select</button>
+        </div>
+
+        <!-- Chicken Wings -->
+        <div class="product-card">
+            <img src="https://images.unsplash.com/photo-1527477396000-e27163b481c2?q=80&w=1000&auto=format&fit=crop"
+                alt="Chicken Wings">
+            <h2>Chicken Wings</h2>
+            <p>Price: ₹240</p>
+            <button onclick="selectProduct('Chicken Wings')">Select</button>
+        </div>
+
+        <!-- Veg Momos -->
+        <div class="product-card">
+            <img src="https://images.unsplash.com/photo-1625220194771-7ebdea0b70b9?q=80&w=1000&auto=format&fit=crop"
+                alt="Veg Momos">
+            <h2>Veg Momos</h2>
+            <p>Price: ₹140</p>
+            <button onclick="selectProduct('Veg Momos')">Select</button>
+        </div>
+
+        <!-- Chicken Shawarma -->
+        <div class="product-card">
+            <img src="https://images.unsplash.com/photo-1529006557810-274b9b2fc783?q=80&w=1000&auto=format&fit=crop"
+                alt="Chicken Shawarma">
+            <h2>Chicken Shawarma</h2>
+            <p>Price: ₹200</p>
+            <button onclick="selectProduct('Chicken Shawarma')">Select</button>
+        </div>
+
+        <!-- Masala Dosa -->
+        <div class="product-card">
+            <img src="https://images.unsplash.com/photo-1668236543090-82eba5ee5976?q=80&w=1000&auto=format&fit=crop"
+                alt="Masala Dosa">
+            <h2>Masala Dosa</h2>
+            <p>Price: ₹120</p>
+            <button onclick="selectProduct('Masala Dosa')">Select</button>
+        </div>
+
+        <!-- Chole Bhature -->
+        <div class="product-card">
+            <img src="https://images.unsplash.com/photo-1626132647523-66f5bf380027?q=80&w=1000&auto=format&fit=crop"
+                alt="Chole Bhature">
+            <h2>Chole Bhature</h2>
+            <p>Price: ₹160</p>
+            <button onclick="selectProduct('Chole Bhature')">Select</button>
+        </div>
+
+        <!-- Paneer Roll -->
+        <div class="product-card">
+            <img src="https://images.unsplash.com/photo-1628294895950-9805252327bc?q=80&w=1000&auto=format&fit=crop"
+                alt="Paneer Roll">
+            <h2>Paneer Roll</h2>
+            <p>Price: ₹150</p>
+            <button onclick="selectProduct('Paneer Roll')">Select</button>
+        </div>
+
+        <!-- Nachos -->
+        <div class="product-card">
+            <img src="https://images.unsplash.com/photo-1513456852971-30c0b8199d4d?q=80&w=1000&auto=format&fit=crop"
+                alt="Nachos">
+            <h2>Nachos with Cheese</h2>
+            <p>Price: ₹170</p>
+            <button onclick="selectProduct('Nachos with Cheese')">Select</button>
+        </div>
+
+        <!-- Chocolate Milkshake -->
+        <div class="product-card">
+            <img src="https://images.unsplash.com/photo-1572490122747-3968b75cc699?q=80&w=1000&auto=format&fit=crop"
+                alt="Chocolate Milkshake">
+            <h2>Chocolate Milkshake</h2>
+            <p>Price: ₹150</p>
+            <button onclick="selectProduct('Chocolate Milkshake')">Select</button>
+        </div>
+
+        <!-- Ice Cream Sundae -->
+        <div class="product-card">
+            <img src="https://images.unsplash.com/photo-1563805042-7684c019e1cb?q=80&w=1000&auto=format&fit=crop"
+                alt="Ice Cream Sundae">
+            <h2>Ice Cream Sundae</h2>
+            <p>Price: ₹180</p>
+            <button onclick="selectProduct('Ice Cream Sundae')">Select</button>
+        </div>
+
+    </div>
+
+    <div class="form-section">
+        <h2>Place Your Order</h2>
+
+        <input type="text" id="product" placeholder="Selected Product" readonly>
+        <input type="number" id="quantity" placeholder="Quantity">
+        <input type="text" id="customer_name" placeholder="Your Name">
+        <textarea id="address" placeholder="Delivery Address"></textarea>
+
+        <button onclick="placeOrder()">Place Order</button>
+        <button onclick="addToCart()">Add To Cart</button>
+        <button onclick="startVoiceAssistant()">🎤 Voice Assistant</button>
+
+        <p id="message"></p>
+    </div>
+    
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
